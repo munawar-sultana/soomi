@@ -1,0 +1,7 @@
+@tailwind ;
+@tailwind ;
+@tailwind utilities;
+
+html, body {
+  height: 100%;
+}
